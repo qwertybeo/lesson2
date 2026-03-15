@@ -1,0 +1,79 @@
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+    height: 400px;
+    gap: 20px;
+
+}
+
+.card{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu{
+    display: flex;
+    background-color: black;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.menu a{
+    background-color: rgb(220, 222, 223);
+    font-weight:600 ;
+    padding: 20px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+
+    
+
+}
+.course{
+    background-color: gainsboro;
+    width: fit-content;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    position: relative;
+}
+
+.label{
+    width: 80px;
+    height: 80px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -40px;
+    right: -40px;
+}
+
+.courses{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px 50px;
+}
+
+button{
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+    height: 50px;
+    
+}
+
+
+weighr: ;
